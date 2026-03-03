@@ -5,6 +5,7 @@ using namespace std;
     float p,l;
 
 //Implementasi Prosedur & Fungsi
+//Fungsi untuk menerima input dari user
 void Input(){
     cout << "Masukkan Panjang : " ;
     cin >> p;
