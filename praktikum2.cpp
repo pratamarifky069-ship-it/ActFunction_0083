@@ -24,6 +24,7 @@ void Output (){
     cout << "Hasilnya = " << LuasPersegi(p,l) << endl;
 }
 //Program Utama
+//Program  utama untuk menjalankan fungsi
 int main()
 {//start
     Input();
