@@ -16,7 +16,7 @@ void Input(){
 float LuasPersegi(float x, float y){
     return x*y;
 }
-
+//Fungsi untuk menjumlahkan tiga angka
 int Jumlah(int a, int b, int c){
     return a+b+c;
 }
