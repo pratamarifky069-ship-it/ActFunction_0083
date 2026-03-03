@@ -12,7 +12,7 @@ void Input(){
     cout << "Masukkan Lebar : ";
     cin >> l;
 }
-
+//Fungsi untuk menghitung luas persegi
 float LuasPersegi(){
     return p*l;
 }
